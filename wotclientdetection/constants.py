@@ -23,12 +23,12 @@ GAME_METADATA = {
     },
     Game.WORLD_OF_WARSHIPS: {
         'names': ('world of warships', 'world_of_warships', 'wows'),
-        'executable_names': ('WorldOfWarships.exe', 'WorldOfWarships64.exe'),
+        'executable_names': ('WorldOfWarships.exe',),
         'steam_app_ids': ('552990',),
     },
     Game.TANKS_BLITZ: {
-        'names': ('tanks blitz', 'tanksblitz'),
-        'executable_names': ('tanksblitz',),
+        'names': ('Tanks_Blitz', 'tanks blitz', 'tanksblitz'),
+        'executable_names': ('tanksblitz.exe',),
         'steam_app_ids': (),
     },
 }
