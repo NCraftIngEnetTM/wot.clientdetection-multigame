@@ -27,8 +27,8 @@ GAME_METADATA = {
         'steam_app_ids': ('552990',),
     },
     Game.TANKS_BLITZ: {
-        'names': ('tanks blitz', 'tanksblitz', 'tankiblitz'),
-        'executable_names': ('TanksBlitz.exe', 'TankiBlitz.exe'),
+        'names': ('tanks blitz', 'tanksblitz'),
+        'executable_names': ('tanksblitz',),
         'steam_app_ids': (),
     },
 }
